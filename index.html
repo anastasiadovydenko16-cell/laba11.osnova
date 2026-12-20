@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторная 11</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .box {
+      min-height: 180px;
+    }
+
+    .news-box {
+      min-height: 260px;
+    }
+
+    .post-box {
+      min-height: 100px;
+    }
+
+    @media (max-width: 1199.98px) {
+      .right-col,
+      .right-col > .row {
+        display: contents;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container my-4">
+    <h1 class="mb-4">Новостная страница</h1>
+
+    <div class="row g-4">
+
+      <!-- Главная новость -->
+      <div class="col-12 col-xl-8 order-2 order-md-1 order-xl-1">
+        <div class="news-box bg-primary text-white p-4 h-100">
+          <h2>Главная новость</h2>
+          <p>Здесь находится основной текст главной новости</p>
+
+          <!-- Список постов -->
+          <h4 class="mt-4 mb-3">Список постов</h4>
+          <div class="row g-4">
+            <div class="col-12 col-md-4 col-xl-6">
+              <div class="post-box bg-light text-dark p-3 h-100">
+                <h5>Пост 1</h5>
+                <p class="mb-0">Краткое описание первого поста</p>
+              </div>
+            </div>
+            <div class="col-12 col-md-4 col-xl-6">
+              <div class="post-box bg-light text-dark p-3 h-100">
+                <h5>Пост 2</h5>
+                <p class="mb-0">Краткое описание второго поста</p>
+              </div>
+            </div>
+            <div class="col-12 col-md-4 col-xl-6">
+              <div class="post-box bg-light text-dark p-3 h-100">
+                <h5>Пост 3</h5>
+                <p class="mb-0">Краткое описание третьего поста</p>
+              </div>
+            </div>
+            <div class="col-12 col-md-4 col-xl-6 d-md-none d-xl-block">
+              <div class="post-box bg-light text-dark p-3 h-100">
+                <h5>Пост 4</h5>
+                <p class="mb-0">Краткое описание четвертого поста</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Правая часть: баннер и боковая панель -->
+      <div class="right-col col-12 col-xl-4 order-xl-2">
+        <div class="row g-4">
+
+          <!-- Рекламный баннер -->
+          <div class="col-12 col-md-6 col-xl-12 order-1 order-md-2 order-xl-1">
+            <div class="box bg-warning text-dark p-4 h-100">
+              <h3>Рекламный баннер</h3>
+              <p class="mb-0">Место для рекламы или акции</p>
+            </div>
+          </div>
+
+          <!-- Боковая панель -->
+          <div class="col-12 col-md-6 col-xl-12 order-3 order-md-3 order-xl-2">
+            <div class="box bg-secondary text-white p-4 h-100">
+              <h3>Боковая панель</h3>
+              <p class="mb-0">Дополнительные ссылки и рубрики</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
